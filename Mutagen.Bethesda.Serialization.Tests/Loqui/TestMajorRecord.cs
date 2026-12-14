@@ -42,7 +42,7 @@ public class TestMajorRecord : ITestMajorRecord, IEquatable<TestMajorRecord>
     }
 
     public IEnumerable<IAssetLinkGetter> EnumerateAssetLinks(AssetLinkQuery queryCategories, IAssetLinkCache? linkCache = null,
-        Type? assetType = null)
+        Type? assetType = null, bool iterateNestedRecords = true)
     {
         throw new NotImplementedException();
     }
@@ -57,7 +57,7 @@ public class TestMajorRecord : ITestMajorRecord, IEquatable<TestMajorRecord>
         throw new NotImplementedException();
     }
 
-    public IEnumerable<IAssetLink> EnumerateListedAssetLinks()
+    public IEnumerable<IAssetLink> EnumerateListedAssetLinks(bool iterateNestedRecords = true)
     {
         throw new NotImplementedException();
     }

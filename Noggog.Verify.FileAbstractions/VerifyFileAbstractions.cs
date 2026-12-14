@@ -28,7 +28,7 @@ public static class VerifyFileAbstractions
     static Target FileToTarget(IFileSystem fileSystem, string filePath)
     {
         var ext = Path.GetExtension(filePath).TrimStart('.');
-        if (FileExtensions.IsText(ext))
+        if (FileExtensions.IsTextExtension(ext))
         {
             var data = fileSystem.File.ReadAllText(filePath);
             return new(Path.GetExtension(filePath).TrimStart('.'), data, Path.GetFileNameWithoutExtension(filePath));

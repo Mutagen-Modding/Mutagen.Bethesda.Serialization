@@ -73,7 +73,7 @@ This is a **C# serialization library** that provides JSON and YAML serialization
 ## Build System
 
 - Uses **dual solution structure**: Main solution for library code, separate test solution for integration tests
-- Requires .NET 8.0/9.0
+- Requires .NET 10.0/11.0
 - Uses **GitVersion** for automatic versioning
 - **Central Package Management** via Directory.Packages.props
 - Tests use **xUnit** with **Verify** for snapshot testing
