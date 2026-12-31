@@ -38,7 +38,7 @@ public static partial class SerializationHelper
         }
         else
         {
-            kernel.WriteUInt32(writer, fieldName, item.Index.Value, 0);
+            kernel.WriteUInt32(writer, fieldName, item.Index.Value, default, checkDefaults: false);
         }
     }
 }
